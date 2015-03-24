@@ -17,6 +17,7 @@ subversion
 
 Необходимые модули perl:
 * Config::INI (`libconfig-ini-perl`)
+* XML::Parser (`libxml-parser-perl`)
 
 Необходимые модули python:
 * MySQLdb (`python-mysqldb`)
