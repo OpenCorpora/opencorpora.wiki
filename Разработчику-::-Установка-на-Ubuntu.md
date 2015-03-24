@@ -18,6 +18,9 @@ subversion
 Необходимые модули perl:
 * Config::INI (`libconfig-ini-perl`)
 
+Необходимые модули python:
+* MySQLdb (`python-mysqldb`)
+
 ### 2. Настраиваем БД
 Логинимся в MySQL под пользователем `root` и создаём базу данных и пользователя для работы с ней:
 
