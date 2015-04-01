@@ -48,7 +48,7 @@ cd /var/www/html
 curl -sS https://getcomposer.org/installer | php
 php composer.phar install
 ```
-Должен появиться каталог `vendor`.
+Должны появиться каталоги `vendor`, `assets/vendor`.
 
 ### 5. Настраиваем Smarty
 Каталог `smarty_dir` можно называть как угодно и создавать где угодно, главное потом прописать правильный путь к нему в `config.ini` (см. шаг 6)
