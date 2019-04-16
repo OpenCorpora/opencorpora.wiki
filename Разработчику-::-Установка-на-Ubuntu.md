@@ -13,7 +13,7 @@ git \
 subversion
 ```
 
-(Для более свежих дистрибутивов вместо `php5 php5-mysql php5-curl php5-intl` будет `php7.0 php7.0-mysql php7.0-curl php7.0-mbstring libapache2-mod-php7.0`).
+(Для более свежих дистрибутивов вместо `php5 php5-mysql php5-curl php5-intl` будет `php7.0 php7.0-mysql php7.0-curl php7.0-mbstring php7.0-xml libapache2-mod-php7.0`.)
 
 Для работы вспомогательных скриптов также понадобятся `perl` и `python`, на современных системах они стоят по умолчанию.
 
