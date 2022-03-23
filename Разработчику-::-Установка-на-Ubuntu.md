@@ -13,10 +13,9 @@ git \
 subversion
 ```
 
-(Для более свежих дистрибутивов вместо `php5 php5-mysql php5-curl php5-intl` будет `php7.0 php7.0-mysql php7.0-curl php7.0-mbstring php7.0-xml libapache2-mod-php7.0`.)
+(Для более свежих дистрибутивов вместо `php5 php5-mysql php5-curl php5-intl` будет `php7.4 php7.4-mysql php7.4-curl php7.4-mbstring php7.4-xml libapache2-mod-php7.4`.)
 
 Для работы вспомогательных скриптов также понадобятся `perl` и `python`, на современных системах они стоят по умолчанию.
-
 Необходимые модули perl:
 * Config::INI (`libconfig-ini-perl`)
 * DBD::mysql (`libdbd-mysql-perl`)
@@ -24,14 +23,15 @@ subversion
 * XML::Parser (`libxml-parser-perl`)
 
 Необходимые модули python:
-* MySQLdb (`python-mysqldb`)
+* MySQLdb (`python-mysqldb`) (только в дистрибутивах, где есть Python 2.x)
 
 ### 2. Настраиваем БД
 Логинимся в MySQL под пользователем `root` и создаём базу данных и пользователя для работы с ней:
 
 ```sql
 CREATE DATABASE corpora DEFAULT CHARSET utf8;
-GRANT DELETE, INSERT, LOCK TABLES, SELECT, UPDATE, ALTER, CREATE ON corpora.* TO username IDENTIFIED BY 'password';
+CREATE USER username@localhost IDENTIFIED BY 'password';
+GRANT DELETE, INSERT, LOCK TABLES, SELECT, UPDATE, ALTER, CREATE ON corpora.* TO username@localhost;
 ```
 Пытаемся зайти в базу под этим пользователем и проверяем, что оно работает.
 
