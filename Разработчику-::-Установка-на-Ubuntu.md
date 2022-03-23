@@ -50,6 +50,7 @@ Composer -- это менеджер зависимостей, написанны
 sudo apt-get install curl  # если его ещё нет
 cd /var/www/html
 curl -sS https://getcomposer.org/installer | php
+php composer.phar self-update --1  # даунгрейдим до старой версии, новая не поддерживает все плагины
 php composer.phar install
 ```
 Должны появиться каталоги `vendor`, `assets/vendor`.
